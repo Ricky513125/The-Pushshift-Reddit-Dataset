@@ -1,0 +1,8 @@
+# -d 表示解压 (decompress)
+zstd -d file.txt.zst
+
+# 同样，-k 可以保留压缩文件
+zstd -d -k RC_2019-04.zst
+zstd -d -k RS_2019-04.zst
+
+太占空间了，现在先不解压缩了
